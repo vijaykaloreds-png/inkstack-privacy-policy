@@ -29,6 +29,10 @@ The games use local device storage for information such as puzzle progress, scor
 
 **The other nine puzzle games listed above (0.4.0)** use local gameplay. Their developer test tools are separate from normal play. The release game flow does not request live Google AdMob ads. This notice will be updated if that changes.
 
+**PhonePe builds with optional Google ads (Inkstack 0.2 and the other games from 0.5 when the rewarded option is present).** These versions use Google AdMob instead of Unity LevelPlay. You can choose to watch an ad for a hint in Inkstack or a bonus design fragment in the other games. Playing does not require watching an ad. A consent check and ad loading may contact Google before you choose to watch. Google may process your IP address, approximate location derived from IP, device and app information, app interactions, diagnostic data and identifiers for ad delivery, measurement, security and fraud prevention. These builds request child-directed treatment, restrict ad content to G, disable SDK coarse location collection and remove the Android advertising ID permission. Ad availability varies.
+
+Open Settings → Privacy in the game to read this notice and manage ad choices where available. For information on Google's processing, controls and retention, see [How Google uses information from apps](https://policies.google.com/technologies/partner-sites) and [Google’s privacy policy](https://policies.google.com/privacy).
+
 ## Support, sharing and choices
 
 If you email support, the developer receives your email address and whatever details you choose to send. These are used to respond and resolve the issue, and kept only as needed for support or legal obligations. Please do not send passwords or sensitive information. The developer does not sell your personal information. The app store processes downloads and store activity under its own privacy policy.
